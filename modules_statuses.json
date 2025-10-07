@@ -1,0 +1,8 @@
+{
+    "Authentication": true,
+    "Product": true,
+    "Cart": true,
+    "Order": true,
+    "Payment": true,
+    "Settings": true
+}
